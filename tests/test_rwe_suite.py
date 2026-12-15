@@ -25,7 +25,7 @@ class RweSuiteTestCase(unittest.TestCase):
     def test_full_rwe_biostatistics_pipeline(self) -> None:
         from clinres_toolkit.rwe_modeling import run_advanced_biostatistics_suite
 
-        cohort = generate_synthetic_cohort(n_ckd=420, n_lung=80, n_cross=80, seed=202612)
+        cohort = generate_synthetic_cohort(n_ckd=420, n_lung=300, n_cross=80, seed=202612)
         res = run_advanced_biostatistics_suite(cohort)
         self.assertTrue(res["all_passed"])
         self.assertLess(res["mice"]["mean_drift_pct"], 3.0)
