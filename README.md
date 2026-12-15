@@ -13,6 +13,13 @@
 > **No Code Required? Launch the Browser-Based 10-in-1 Clinical Research Suite → [https://med.kaixinstudy.cn/tools](https://med.kaixinstudy.cn/tools)**  
 > Generate publication-grade **PRISMA 2020 SVG flowcharts**, **RoB 2 / NOS / QUADAS-2 `robvis` traffic-light plots**, **DerSimonian-Laird Forest Plots**, **STARD `2×2` Wilson CI tables**, **ClinicalTrials.gov overlap checks**, and **formatted Word (`.doc`) *Methods* paragraphs** directly in your browser (8 languages, zero watermark).
 
+
+> **NEW · Local-First AI Clinical Biostatistics Studio (Ollama `127.0.0.1` + WorkBuddy / Doubao Zero-PII Synergy + Single-File Offline HTML)**
+> - **中国大陆免梯高速直连（医院内网/手机秒开）**: [https://med.kaixinstudy.cn/studio/research](https://med.kaixinstudy.cn/studio/research)
+> - **GitHub Pages Live Studio**: [https://kaider22.github.io/clinical-research-toolkit/studio.html](https://kaider22.github.io/clinical-research-toolkit/studio.html)
+> - **断网单文件离线版 (双击即用, ~218 KB)**: [`studio/clinical-research-studio.html`](studio/clinical-research-studio.html) · **WorkBuddy Skill**: [`skills/clinical-research-studio/SKILL.md`](skills/clinical-research-studio/SKILL.md)
+> - Drag-and-drop CSV/Excel in browser memory (0 bytes uploaded) -> **NEJM/Lancet 3-line `Table 1` (1-click paste to Word)**, **300-DPI Vector `ROC` & `Kaplan-Meier` SVGs**, **Local `127.0.0.1` Ollama streaming**, or **1-click Zero-PII math-locked prompt bundle for WorkBuddy & Doubao (豆包)**.
+
 ---
 
 ## 1. Ready-to-Use Clinical Manuscript & Cohort Templates (Zero Code)
