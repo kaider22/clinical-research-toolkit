@@ -91,7 +91,7 @@ def _cmd_rwe(args: argparse.Namespace) -> int:
         )
         return 2
 
-    cohort = generate_synthetic_cohort(n_ckd=args.n_ckd, n_lung=120, n_cross=40, seed=args.seed)
+    cohort = generate_synthetic_cohort(n_ckd=args.n_ckd, n_lung=300, n_cross=80, seed=args.seed)
     res = run_advanced_biostatistics_suite(cohort)
     if args.json:
         print(json.dumps(res, indent=2, ensure_ascii=False))
