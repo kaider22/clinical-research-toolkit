@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinical-research-toolkit"
+version = "1.0.0"
+description = "Zero-dependency clinical biostatistics calculators (DerSimonian-Laird Meta-Analysis, STARD 2x2 Wilson CI, PSM SMD Balance, Sample Size), EQUATOR templates, and clinical research agent skills."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Hui Luo" }
+]
+keywords = [
+  "clinical-research",
+  "biostatistics",
+  "meta-analysis",
+  "prisma-2020",
+  "propensity-score-matching",
+  "stard",
+  "strobe",
+  "medical-ai"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Healthcare Industry",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.urls]
+Homepage = "https://med.kaixinstudy.cn/tools"
+Repository = "https://github.com/kaider22/clinical-research-toolkit"
+"Interactive Web Suite (10 Free Tools)" = "https://med.kaixinstudy.cn/tools"
+"Clinical Cohort & Registry Solutions" = "https://med.kaixinstudy.cn/hospital-solution"
+
+[project.scripts]
+clinres = "clinres_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

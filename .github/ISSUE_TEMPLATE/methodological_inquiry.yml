@@ -1,0 +1,31 @@
+name: Clinical Biostatistics Bug / Template Request (No Patient PHI!)
+description: Report a calculation edge case, request a new EQUATOR/REDCap template, or ask a public methodology question
+title: "[Methodology]: "
+labels: ["methodology"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **HIPAA / Patient Privacy Warning**: NEVER upload raw patient names, medical record numbers, or private clinical spreadsheets to a public GitHub Issue.  
+        > For **private 1-on-1 study design, Major Revision biostatistics rescue, or Department Specialty Disease Registry consultations**, use our confidential channels instead:  
+        > - **Web Suite & Rescue Triage**: [https://med.kaixinstudy.cn/tools](https://med.kaixinstudy.cn/tools)  
+        > - **Telegram Research Desk**: [@MedPaperLab_Bot](https://t.me/MedPaperLab_Bot?start=gh_issue)
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Study Type / Module
+      options:
+        - Systematic Review & Meta-Analysis (PRISMA 2020 / Forest Plot / robvis)
+        - Retrospective Cohort & Propensity Score Matching (STROBE / IPTW)
+        - Diagnostic Accuracy / Clinical Prediction Model (STARD / TRIPOD+AI)
+        - Case Report & Resident Research (CARE)
+        - Specialty Disease Cohort Data Dictionary (REDCap / OMOP)
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Methodological Question or Feature Proposal
+      placeholder: Describe the statistical formula, reporting checklist item, or template enhancement...
+    validations:
+      required: true

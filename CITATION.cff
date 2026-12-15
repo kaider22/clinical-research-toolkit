@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Clinical Research & Biostatistics Toolkit: Templates, Reporting Checklists, and Reproducible Calculators"
+message: "If you use these templates or biostatistical verification utilities in your clinical study, please cite this repository."
+type: software
+authors:
+  - family-names: "Luo"
+    given-names: "Hui"
+    alias: "kaider22"
+repository-code: "https://github.com/kaider22/clinical-research-toolkit"
+url: "https://med.kaixinstudy.cn/tools"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-15"
+keywords:
+  - clinical-research
+  - biostatistics
+  - meta-analysis
+  - prisma-2020
+  - propensity-score-matching
+  - medical-writing
+  - disease-registry
