@@ -3,6 +3,7 @@
 [![CI](https://github.com/kaider22/clinical-research-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/kaider22/clinical-research-toolkit/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0ea5e9.svg)](LICENSE)
 [![Free Web Suite](https://img.shields.io/badge/10--in--1%20Web%20Tools-Free%20%26%20No%20Watermark-10b981.svg)](https://med.kaixinstudy.cn/tools)
+[![Interactive Calculators](https://img.shields.io/badge/GitHub%20Pages-Interactive%20Calculators-0f766e.svg)](https://kaider22.github.io/clinical-research-toolkit/)
 [![YouTube](https://img.shields.io/badge/YouTube-%40TongXueMedResearch-ef4444.svg?logo=youtube&logoColor=white)](https://www.youtube.com/@TongXueMedResearch)
 [![Follow on X](https://img.shields.io/badge/X-%40TongXueMed-111827.svg?logo=x&logoColor=white)](https://x.com/TongXueMed)
 [![Telegram Blueprints](https://img.shields.io/badge/Telegram-Free%20PDF%20Blueprints-2563eb.svg?logo=telegram&logoColor=white)](https://t.me/MedPaperLab_Bot?start=gh_toolkit)
