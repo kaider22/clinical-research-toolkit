@@ -54,6 +54,20 @@ clinres psm-smd --m1 64.2 --sd1 11.5 --m2 63.8 --sd2 11.9
 clinres sample-size --p1 0.35 --p2 0.20 --power 0.80 --dropout 0.10
 ```
 
+### Real-World Evidence (RWE) Advanced Modeling Suite (`v1.1.0`)
+
+Install optional RWE modeling dependencies (`numpy`, `pandas`, `scikit-learn`, `lifelines`) to run the complete observational cohort biostatistics pipeline—covering **20% missing-data MICE imputation**, **1:1 caliper Propensity Score Matching (`|SMD| < 0.10`)**, **Kaplan-Meier / Log-Rank & multivariable Cox Proportional Hazards (`HR` & 95% CI)**, and **70/30 temporal external validation with Brier calibration & Decision Curve Analysis (`DCA`) net benefit**:
+
+```bash
+pip install -e ".[rwe]"
+
+# Run the reproducible 500-patient CKD SGLT2i RWE validation benchmark
+clinres rwe-suite
+```
+
+> **Evaluating Hospital-Scale EHR Structuring & Specialty Disease Platforms?**  
+> See our companion open-source B2B benchmark repository **[`clinical-ehr-bench`](https://github.com/kaider22/clinical-ehr-bench)** (10-Dimension Hospital Clinical Data & Specialty Registry Evaluation Standard, 67 adversarial cases, 6 synthetic stamped/tilted hospital scan fixtures, and 800-patient cohort generator) or request a private triage via [@MedPaperLab_Bot](https://t.me/MedPaperLab_Bot?start=gh_rwe_stats).
+
 ### Install as an AI Agent Skill (`SKILL.md`)
 
 Copy [`skills/clinical-biostatistics-audit/SKILL.md`](skills/clinical-biostatistics-audit/SKILL.md) into your `~/.claude/skills/` or `~/.agents/skills/` directory to equip your coding agent with EQUATOR reporting compliance and deterministic clinical statistics checks.

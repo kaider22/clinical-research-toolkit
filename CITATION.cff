@@ -9,7 +9,7 @@ authors:
 repository-code: "https://github.com/kaider22/clinical-research-toolkit"
 url: "https://med.kaixinstudy.cn/tools"
 license: MIT
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-15"
 keywords:
   - clinical-research

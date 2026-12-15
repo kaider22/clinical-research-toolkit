@@ -10,7 +10,7 @@ permissions:
   contents: read
 
 jobs:
-  test-biostats-and-templates:
+  test-core-zero-dep:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - name: Install package
+      - name: Install zero-dependency core
         run: |
           python -m pip install --upgrade pip
           python -m pip install -e .
@@ -33,3 +33,19 @@ jobs:
           clinres diag2x2 --tp 84 --fp 12 --fn 6 --tn 148
           clinres sample-size --p1 0.35 --p2 0.20
           clinres psm-smd --m1 64.2 --sd1 11.5 --m2 63.8 --sd2 11.9
+
+  test-rwe-advanced-suite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install package with [rwe] dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[rwe]"
+      - name: Run full RWE MICE + PSM + Cox PH + DCA test suite
+        run: |
+          python -m unittest discover -s tests -v
+          clinres rwe-suite

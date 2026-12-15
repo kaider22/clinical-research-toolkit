@@ -77,6 +77,43 @@ def _cmd_smd(args: argparse.Namespace) -> int:
     return 0
 
 
+
+
+def _cmd_rwe(args: argparse.Namespace) -> int:
+    try:
+        from .rwe_modeling import run_advanced_biostatistics_suite
+        from .synthetic_cohort import generate_synthetic_cohort
+    except ImportError as exc:
+        print(
+            f"Missing optional RWE dependencies ({exc}).\n"
+            'Install with: pip install -e ".[rwe]"',
+            file=__import__("sys").stderr,
+        )
+        return 2
+
+    cohort = generate_synthetic_cohort(n_ckd=args.n_ckd, n_lung=120, n_cross=40, seed=args.seed)
+    res = run_advanced_biostatistics_suite(cohort)
+    if args.json:
+        print(json.dumps(res, indent=2, ensure_ascii=False))
+        return 0
+
+    m = res["mice"]
+    p = res["psm"]
+    s = res["survival_cox"]
+    e = res["external_validation_dca"]
+    print("=== Real-World Evidence (RWE) Biostatistics Suite (v1.1.0) ===")
+    print(f"1. MICE Imputation ({m['injected_missing_pct']}% missing): eGFR mean {m['egfr_true_mean']} -> {m['egfr_imputed_mean']} (drift {m['mean_drift_pct']}%)")
+    print(f"2. 1:1 Caliper PSM ({p['matched_pairs']} pairs): max SMD {p['max_pre_smd']:.3f} -> {p['max_post_smd']:.3f} (<0.10: {p['strict_smd_lt_010']})")
+    print(f"3. Multivariate Cox PH: HR = {s['cox_sglt2_hr']} (95% CI {s['cox_sglt2_ci95'][0]}-{s['cox_sglt2_ci95'][1]}, p = {s['cox_sglt2_p']}, C-index = {s['cox_c_index']})")
+    print(f"4. Temporal External Val (70/30): AUC = {e['external_auc']}, Brier = {e['brier_score']}, DCA Net Benefit @0.25 = {e['dca_net_benefit_model']:+.3f}")
+    print(
+        "\n[RWE Cohort Support] Need custom EHR cohort cleaning, MICE+PSM+Cox modeling, or Major Revision rescue?\n"
+        "  -> Interactive Tools: https://med.kaixinstudy.cn/tools\n"
+        "  -> RWE & Telegram Triage: https://t.me/MedPaperLab_Bot?start=gh_rwe_stats"
+    )
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="clinres",
@@ -113,6 +150,12 @@ def build_parser() -> argparse.ArgumentParser:
     p_p.add_argument("--m2", type=float, required=True)
     p_p.add_argument("--sd2", type=float, required=True)
     p_p.set_defaults(func=_cmd_smd)
+
+    p_rwe = sub.add_parser("rwe-suite", help="Run end-to-end RWE pipeline (MICE + 1:1 PSM + KM/Cox PH + Temporal External Validation & DCA).")
+    p_rwe.add_argument("--n-ckd", type=int, default=420, help="Synthetic CKD cohort size (default: 420).")
+    p_rwe.add_argument("--seed", type=int, default=202612)
+    p_rwe.add_argument("--json", action="store_true")
+    p_rwe.set_defaults(func=_cmd_rwe)
 
     return parser
 
