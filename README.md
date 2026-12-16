@@ -82,7 +82,26 @@ Copy [`skills/clinical-biostatistics-audit/SKILL.md`](skills/clinical-biostatist
 
 ---
 
-## 3. When Self-Serve Templates Aren't Enough (Clinical Research & Cohort Support)
+## 3. 中文临床科研方法学权威指南与免费在线工具导航（Chinese Methodology Guides）
+
+面向中国临床医生、科室主任（Lead PI）、规培住院医与医学生的中文实战专题指南与零登录浏览器科研工具直达入口（全部免费阅读，严格遵循 ICMJE / COPE 学术规范）：
+
+| 主题方向 | 权威中文指南（含对照表 & FAQ） | 配套免费在线工具 |
+| :--- | :--- | :--- |
+| **临床回顾性研究** | [临床回顾性研究常见统计学偏倚与审稿人高频质疑自查表](https://med.kaixinstudy.cn/guides/retrospective-study-statistical-bias) | [EQUATOR / STROBE 核查表](https://med.kaixinstudy.cn/tools/checklists) |
+| **SCI 大修返修** | [SCI 医学论文大修（Major Revision）逐条回复信规范写法与时间规划](https://med.kaixinstudy.cn/guides/sci-major-revision-rebuttal) | [DOI 引用 & CRediT 投稿信](https://med.kaixinstudy.cn/tools/citation) |
+| **临床预测模型** | [临床预测模型投稿前 TRIPOD+AI 报告规范全项核查清单](https://med.kaixinstudy.cn/guides/tripod-ai-prediction-model-checklist) | [诊断 2×2 Wilson CI 计算器](https://med.kaixinstudy.cn/tools/diagnostic-2x2) |
+| **医学影像组学** | [医学影像组学多中心研究：ICC 特征筛选与 ComBat 批次校正要点](https://med.kaixinstudy.cn/guides/radiomics-multicenter-icc-combat) | [结构化科研沙箱](https://med.kaixinstudy.cn/ai-sandbox) |
+| **孟德尔随机化 & 公共库** | [2026 孟德尔随机化（MR）与公共数据库（NHANES/TCGA）STROBE-MR 避坑指南](https://med.kaixinstudy.cn/guides/mendelian-randomization-strobe-mr-2026) | [PubMed PICO + MeSH 检索式](https://med.kaixinstudy.cn/tools/pubmed-mesh) |
+| **医院科室专病数据库** | [医院临床科室建设合规专病数据库的 5 个核心评估维度](https://med.kaixinstudy.cn/guides/hospital-specialty-disease-database-guide) | [医院专病库解决方案](https://med.kaixinstudy.cn/hospital-solution) |
+| **Meta 分析实操** | [医学生与住院医 Meta 分析实操：PRISMA 2020 流程图与偏倚风险评估](https://med.kaixinstudy.cn/guides/meta-analysis-prisma-2020-rob-guide) | [PRISMA 2020](https://med.kaixinstudy.cn/tools/prisma-2020) · [robvis](https://med.kaixinstudy.cn/tools/robvis) · [森林图](https://med.kaixinstudy.cn/tools/forest-plot) |
+| **单细胞联合临床队列** | [单细胞转录组与临床队列联合验证的常见审稿问题与回应思路](https://med.kaixinstudy.cn/guides/scrna-seq-clinical-cohort-validation) | [OpenAlex 期刊筛选器](https://med.kaixinstudy.cn/tools/journal-finder) |
+| **样本量估算** | [临床试验样本量估算（PASS / R）常见误区与参数设定规范](https://med.kaixinstudy.cn/guides/clinical-trial-sample-size-pass-r-guide) | [样本量计算器](https://med.kaixinstudy.cn/tools/sample-size) · [ClinicalTrials 雷达](https://med.kaixinstudy.cn/tools/clinicaltrials) |
+| **10 合 1 免费工具台** | [仝学科研（TongXue MedResearch）10 大免费临床科研在线工具使用指南](https://med.kaixinstudy.cn/guides/tongxue-free-clinical-research-tools) | [全部 10 大免费在线工具](https://med.kaixinstudy.cn/tools?lang=zh) · [中文指南目录](https://med.kaixinstudy.cn/guides) |
+
+---
+
+## 4. When Self-Serve Templates Aren't Enough (Clinical Research & Cohort Support)
 
 Most clinical studies stall at three bottlenecks: **messy multi-year hospital EHR spreadsheets**, **urgent 14-day `Major Revision` biostatistical re-analyses**, or **department-scale specialty disease registry construction**.
 
